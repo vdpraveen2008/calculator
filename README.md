@@ -1,5 +1,5 @@
 # Ex.No:06 JavaScript Calculator
-## Date:
+## Date:02/12/2026
 ## AIM
 
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
@@ -20,8 +20,9 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 ## PROGRAM
 
 
-
 ## OUTPUT
+<img width="707" height="672" alt="Screenshot 2026-12-02 200621" src="https://github.com/user-attachments/assets/61ce51fd-e54a-4697-b9e9-4aea96a6981d" />
+
 
 
 ## RESULT
